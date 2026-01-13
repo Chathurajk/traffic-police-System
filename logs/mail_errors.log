@@ -1,0 +1,28 @@
+[18-Mar-2025 22:34:23 UTC] Attempting to send email to: ashfak25321@gmail.com
+[18-Mar-2025 22:34:23 UTC] Sending fine email with data: {"id":"4","vehicle_no":"23546PH","violation":"Drunk and Drive","amount":"2500.00","due_date":"2025-04-01"}
+[18-Mar-2025 22:34:29 UTC] Email successfully sent to ashfak25321@gmail.com
+[18-Mar-2025 22:34:29 UTC] Email sent successfully to: ashfak25321@gmail.com
+[18-Mar-2025 23:22:51 UTC] Attempting to send email to: ashfak25321@gmail.com
+[18-Mar-2025 23:22:51 UTC] Sending fine email with data: {"id":"5","vehicle_no":"12-1212","violation":"Dunk and Drive","amount":"100.00","due_date":"2025-04-01"}
+[18-Mar-2025 23:22:54 UTC] Email successfully sent to ashfak25321@gmail.com
+[18-Mar-2025 23:22:54 UTC] Email sent successfully to: ashfak25321@gmail.com
+[18-Mar-2025 23:26:49 UTC] Attempting to send email to: ashfak25321@gmail.com
+[18-Mar-2025 23:26:49 UTC] Sending fine email with data: {"id":"6","vehicle_no":"12-1212","violation":"gfhd","amount":"50.00","due_date":"2025-04-01"}
+[18-Mar-2025 23:26:53 UTC] Email successfully sent to ashfak25321@gmail.com
+[18-Mar-2025 23:26:53 UTC] Email sent successfully to: ashfak25321@gmail.com
+[19-Mar-2025 08:22:20 Europe/Berlin] Attempting to send email to: ochathurajk95@gmail.com
+[19-Mar-2025 08:22:20 Europe/Berlin] Sending fine email with data: {"id":"10","vehicle_no":"MNB1234","violation":"Identification Plates","amount":"1000.00","due_date":"2025-04-02"}
+[19-Mar-2025 08:22:25 Europe/Berlin] Email successfully sent to ochathurajk95@gmail.com
+[19-Mar-2025 08:22:25 Europe/Berlin] Email sent successfully to: ochathurajk95@gmail.com
+[19-Mar-2025 10:22:38 Europe/Berlin] Attempting to send email to: msathsarani16@gmail.com
+[19-Mar-2025 10:22:38 Europe/Berlin] Sending fine email with data: {"id":"11","vehicle_no":"CAR1234","violation":"Identification Plates","amount":"1000.00","due_date":"2025-04-15"}
+[19-Mar-2025 10:22:38 Europe/Berlin] Error sending fine notification: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[19-Mar-2025 10:22:38 Europe/Berlin] Failed to send email to: msathsarani16@gmail.com
+[19-Mar-2025 10:22:50 Europe/Berlin] Attempting to send email to: msathsarani16@gmail.com
+[19-Mar-2025 10:22:50 Europe/Berlin] Sending fine email with data: {"id":"11","vehicle_no":"CAR1234","violation":"Identification Plates","amount":"1000.00","due_date":"2025-04-15"}
+[19-Mar-2025 10:22:50 Europe/Berlin] Error sending fine notification: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[19-Mar-2025 10:22:50 Europe/Berlin] Failed to send email to: msathsarani16@gmail.com
+[19-Mar-2025 10:23:33 Europe/Berlin] Attempting to send email to: msathsarani16@gmail.com
+[19-Mar-2025 10:23:33 Europe/Berlin] Sending fine email with data: {"id":"11","vehicle_no":"CAR1234","violation":"Identification Plates","amount":"1000.00","due_date":"2025-04-15"}
+[19-Mar-2025 10:23:39 Europe/Berlin] Email successfully sent to msathsarani16@gmail.com
+[19-Mar-2025 10:23:39 Europe/Berlin] Email sent successfully to: msathsarani16@gmail.com

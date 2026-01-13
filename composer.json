@@ -1,0 +1,16 @@
+{
+    "name": "fineslanka/webapp",
+    "description": "Traffic Fine Management System",
+    "type": "project",
+    "require": {
+        "php": ">=7.2",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ],
+    "minimum-stability": "stable"
+} 
